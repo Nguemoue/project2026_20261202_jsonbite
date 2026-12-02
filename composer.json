@@ -1,0 +1,12 @@
+{
+    "name": "nguemoue/jsonbite",
+    "description": "Le JSON_NUMERIC_CHECK qui mange le 0. \"0612345678\" part en 612345678, \"+237…\" perd son +. CLI PHP, zéro dépendance.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "bin": [
+        "jsonbite.php"
+    ]
+}
